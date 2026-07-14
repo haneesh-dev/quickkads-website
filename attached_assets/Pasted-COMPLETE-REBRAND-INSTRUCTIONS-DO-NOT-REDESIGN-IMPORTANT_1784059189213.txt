@@ -1,0 +1,464 @@
+COMPLETE REBRAND INSTRUCTIONS (DO NOT REDESIGN)
+
+IMPORTANT
+
+This project is NOT a redesign.
+
+Your job is to preserve the entire existing website structure, layout, spacing, typography scale, animations, transitions, hover effects, responsiveness, marquee behavior, section ordering, and UI components exactly as they are.
+
+Only replace branding, text, images, videos, buttons, and remove specified sections.
+
+Do NOT introduce any new layouts.
+
+Do NOT modify spacing.
+
+Do NOT redesign components.
+
+Do NOT change animations.
+
+Do NOT alter responsive behavior.
+
+Think of this as replacing one company’s identity with another while keeping the same premium experience.
+
+⸻
+
+BRAND REPLACEMENT
+
+Replace every occurrence of:
+
+MadeByShape
+
+with
+
+Quickk Ads
+
+Replace every Shape logo with the official Quickk Ads logo.
+
+Support both:
+
+	•	Light Mode Logo
+	•	Dark Mode Logo
+
+Automatically switch the correct logo depending on the active theme.
+
+⸻
+
+NAVBAR
+
+Keep the navbar exactly the same.
+
+Only change:
+
+Remove Shape logo
+
+↓
+
+Insert Quickk Ads logo
+
+Everything else remains unchanged.
+
+⸻
+
+HERO SECTION
+
+Replace
+
+Hiya, we’re Shape
+
+with
+
+Hello, Welcome to Quickk Ads Media
+
+⸻
+
+Replace the main headline with:
+
+MADE TO BE SEEN.
+
+Second line:
+
+Premium Outdoor Advertising, Digital Marketing & AI Solutions.
+
+⸻
+
+Replace CTA buttons
+
+Primary CTA
+
+Book a Consultation
+
+Secondary CTA
+
+Explore Our Services
+
+Keep all existing button styles, animations and hover effects.
+
+⸻
+
+REMOVE FOUNDER SECTION
+
+Completely remove the founder/co-founder section from the landing page.
+
+Do not leave empty spacing.
+
+The following section should move up naturally.
+
+⸻
+
+HERO VIDEO
+
+I will provide a new video.
+
+Replace the existing landing page video with my video.
+
+Keep:
+
+	•	same dimensions
+	•	autoplay
+	•	looping
+	•	muted
+	•	styling
+	•	animations
+
+Only replace the source.
+
+⸻
+
+ABOUT SECTION
+
+Replace heading with
+
+Who Are We?
+
+Replace all content with:
+
+Quickk Ads is a modern advertising and media company built on over 23 years of industry experience. We combine Outdoor Advertising, Digital Marketing, and AI-powered Business Solutions to help brands increase visibility, build stronger customer connections, and achieve measurable business growth.
+
+⸻
+
+Replace CTA
+
+About Shape
+
+↓
+
+About Us
+
+Remove
+
+Meet the Team
+
+Only one CTA should remain.
+
+⸻
+
+MARQUEE
+
+DO NOT MODIFY
+
+Keep:
+
+	•	animation
+	•	speed
+	•	typography
+	•	styling
+	•	spacing
+
+Exactly identical.
+
+Only replace the displayed words where instructed later.
+
+⸻
+
+REMOVE OUR WORK
+
+Delete the entire
+
+“Our Work”
+
+section.
+
+Remove all related code.
+
+No blank space should remain.
+
+⸻
+
+OUR EXPERTISE → OUR SERVICES
+
+Rename section
+
+Our Expertise
+
+↓
+
+Our Services
+
+Keep the exact same layout.
+
+Keep the exact same cards.
+
+Only replace the content.
+
+⸻
+
+SERVICES CONTENT
+
+Outdoor Advertising
+
+	•	Hoardings
+	•	Traffic Barricades
+	•	Traffic Booths
+	•	LED Display Boards
+
+⸻
+
+Digital Marketing
+
+	•	Search Engine Optimization (SEO)
+	•	Google Ads
+	•	Meta Ads
+	•	Social Media Marketing
+
+⸻
+
+Website Development
+
+	•	Business Websites
+	•	Corporate Websites
+	•	Landing Pages
+	•	E-Commerce Websites
+
+⸻
+
+AI Solutions
+
+	•	AI Agents
+	•	Workflow Automation
+	•	Voice AI
+	•	Mobile App Development
+	•	Custom AI Software
+	•	AI Consulting
+	•	AI + IoT Solutions
+
+⸻
+
+POSITIONING TEXT
+
+Quickk Ads is positioned as a 360° business growth partner, combining traditional advertising with modern digital technologies. Rather than offering isolated services, the company provides businesses with a unified approach to increasing visibility, attracting customers, and improving operational efficiency.
+
+⸻
+
+REMOVE VIDEO AFTER SERVICES
+
+Delete the entire video section immediately following the Services section.
+
+Remove all associated code.
+
+⸻
+
+COMPANY STORY SECTION
+
+Replace
+
+Sharing the Love
+
+with
+
+Built to Make Brands Impossible to Ignore
+
+Replace the complete body with:
+
+Quickk Ads is a full-service branding, outdoor advertising, digital marketing, and web solutions company based in Rajamahendravaram, Andhra Pradesh. Since 2001, we’ve helped businesses transform their presence through strategic creativity, impactful advertising, and measurable digital growth.
+
+From premium outdoor media and traffic barricade advertising to modern websites, AI-powered marketing, SEO, social media management, and performance campaigns, we create integrated brand experiences that deliver real business results—not just impressions.
+
+We design websites that are fast, scalable, and built for growth using modern technologies that give businesses complete control over their content, performance, and online presence.
+
+Whether you’re launching a new brand, scaling an established business, or expanding into new markets, our team delivers solutions tailored to your goals.
+
+At Quickk Ads, we believe every brand deserves to be seen, remembered, and chosen. That’s why we combine over two decades of advertising expertise with innovative digital strategies to help businesses stand out across both physical and digital platforms.
+
+If you’re looking for a trusted partner to elevate your brand through outdoor advertising, digital marketing, website development, SEO, or complete brand transformation, Quickk Ads is ready to build what’s next with you.
+
+⸻
+
+MARQUEE TEXT REPLACEMENT
+
+Keep the exact marquee animation.
+
+Only replace the repeated words with:
+
+MADE TO BE SEEN.
+
+MADE TO GROW.
+
+MADE TO PERFORM.
+
+Repeat continuously using the same animation.
+
+⸻
+
+REMOVE THESE SECTIONS COMPLETELY
+
+Delete:
+
+	•	Blog
+	•	Latest Articles
+	•	Insights
+	•	AI Review
+	•	“See What AI Has To Say About Us”
+
+Remove all associated components.
+
+No empty spacing.
+
+⸻
+
+FOOTER
+
+Keep the exact layout.
+
+Keep animations.
+
+Keep styling.
+
+Keep spacing.
+
+Only replace content.
+
+⸻
+
+Footer Headline
+
+MADE TO BE SEEN.
+
+⸻
+
+CTA
+
+Ready to Grow Your Brand?
+
+⸻
+
+Button
+
+Book a Consultation
+
+⸻
+
+Contact
+
+Phone
+
++91 9000810271
+
++91 9398805679
+
+⸻
+
+Email
+
+contact@quickkadsmedia.com
+
+⸻
+
+Office
+
+QUICKK ADS
+
+ROYALTOWN APARTMENTS
+
+Hukumpeta
+
+Rajamahendravaram
+
+East Godavari District
+
+Andhra Pradesh – 533107
+
+GSTIN/UIN
+
+37AYFPP4063D2Z9
+
+⸻
+
+Social Icons
+
+Keep existing icons.
+
+Update links to:
+
+	•	Instagram
+	•	Facebook
+	•	LinkedIn
+	•	WhatsApp
+
+⸻
+
+FINAL REQUIREMENTS
+
+	•	Preserve the complete visual identity of the existing website.
+	•	Do not redesign any section.
+	•	Do not change typography scale.
+	•	Do not alter spacing or layout.
+	•	Do not modify animations, hover effects, transitions, or responsiveness.
+	•	Replace only branding, text, media, CTA labels, and contact information as specified.
+	•	Remove only the explicitly listed sections and ensure the remaining sections flow seamlessly with no visual gaps.
+	•	The final result should feel like the original premium website, fully transformed into the Quickk Ads brand, with the philosophy “Made To Be Seen.”
+
+
+———-
+
+ATTACHED FILES (USE THESE ASSETS)
+
+I have attached three files with this prompt.
+
+File 1 — Hero Video
+
+	•	This is the new landing page background/hero video.
+	•	Replace the existing hero video with this file.
+	•	Preserve:
+	•	autoplay
+	•	muted
+	•	loop
+	•	object-fit
+	•	responsiveness
+	•	dimensions
+	•	loading behavior
+	•	animations
+	•	Only change the video source.
+
+⸻
+
+File 2 — Quickk Ads Black Logo
+
+	•	Use this logo whenever the website is in Light Mode.
+	•	Replace every Shape logo with this file.
+	•	Keep the exact same logo size, alignment, spacing, and animation.
+
+⸻
+
+File 3 — Quickk Ads White Logo
+
+	•	Use this logo whenever the website is in Dark Mode.
+	•	Automatically switch between the black and white logo based on the current theme.
+	•	Preserve the exact navbar layout and responsiveness.
+
+⸻
+
+ASSET INTEGRATION RULES
+
+	•	Do not rename or ignore the uploaded files.
+	•	Import the assets directly from the project.
+	•	Replace only the corresponding media sources.
+	•	Do not recreate the logos using text or SVG.
+	•	Use the uploaded logo files exactly as provided.
+	•	If the project already has a theme switcher, connect the correct logo to each theme.
+	•	If no theme switcher exists, prepare both logos in the code so theme support can be added later without changing the navbar structure.
+
+⸻
+
+IMPORTANT
+
+Treat these uploaded files as the official Quickk Ads brand assets. Every instance of the MadeByShape logo or the existing hero video should be replaced using these uploaded files while preserving the original layout, animations, spacing, sizing, and responsiveness exactly.
